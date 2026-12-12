@@ -96,6 +96,7 @@ class LocalFileSystem : PxFileSystem {
             } else {
                 src.copyTo(dst, overwrite = true)
             }
+            Unit
         }
     }
 
